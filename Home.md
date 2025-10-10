@@ -1,7 +1,6 @@
 This wiki will demonstrate how to use the data modification interface it provides.
-
 > [BlockStateTester](./BlockStateTester)
 
-> Datapack
+> Custom Heater
 
-> Recipe
+> [Heat Recipe](./Heat-Recipe)
