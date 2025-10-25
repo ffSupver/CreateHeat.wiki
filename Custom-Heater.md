@@ -2,6 +2,9 @@ Here shows the JSON of a Custom Heater.
 
 Your heater block should be in block tag "custom_boiler_heater" so that it can heat boiler directly.
 
+## Path
+{your_namespace}/createheat/heater/your_custom_heater.json
+
 ## Structure
 
 
